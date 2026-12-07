@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [ " T ", "BSB", "SSS" ],
+  "key": {
+    "T": { "item": "minecraft:soul_torch" },
+    "B": { "item": "minecraft:bone" },
+    "S": { "item": "minecraft:stone_bricks" }
+  },
+  "result": { "item": "painfeedback:healing_altar" }
+}
